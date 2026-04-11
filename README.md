@@ -34,12 +34,13 @@ This repository showcases the **Eyecare Kit**, a comprehensive solution designed
 ## 🔥 News
 
 - **[2025.02.17]** We have released the pre-trained weight on HuggingFace and dataset demo of Eyecare-100K.
+- **[now]** We are building our Eyecare-Plus specialized for temporal ocular data such as FFA/ICGA!.
 
 ### TODO
 
 - [x] Release  pre-trained weight of the model.
 - [x] Release the demo of  Eyecare-100K.
-- [ ] Release inference code (e.g. training scripts).
+- [x] Release inference code (e.g. training scripts).
 
 ## 📚 Task Classification and Support
 
@@ -83,7 +84,6 @@ EyecareGPT utilizes `siglip-so400m-patch14-384` as the visual encoder and employ
 | Base Model (EyecareGPT-3.8B) |   `Phi-3.5-mini-instruct`   | [Download](https://huggingface.co/microsoft/Phi-3.5-mini-instruct) |
 |  Base Model (EyecareGPT-7B)  |  `Qwen2.5-VL-7B-Instruct`   | [Download](https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct) |
 
- Training and testing scripts code is coming soon...
 ## 🔗 Citation
 If you found this work useful, please consider giving this repository a star and citing our paper as followed:
 ```
