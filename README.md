@@ -34,7 +34,7 @@ This repository showcases the **Eyecare Kit**, a comprehensive solution designed
 ## 🔥 News
 
 - **[2025.02.17]** We have released the pre-trained weight on HuggingFace and dataset demo of Eyecare-100K.
-- **[now]** We are building our Eyecare-Plus specialized for temporal ocular data such as FFA/ICGA!.
+- **[now]** We are building our EyecareGPT-Plus specialized for temporal ocular data such as FFA/ICGA!.
 
 ### TODO
 
