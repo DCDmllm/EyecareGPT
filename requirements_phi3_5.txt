@@ -1,0 +1,15 @@
+accelerate==0.31.0
+deepspeed==0.14.4
+einops-exts==0.0.4
+einops==0.6.1
+sentencepiece==0.1.99
+transformers==4.43.0
+wandb==0.15.12
+peft==0.4.0
+markdown2==2.4.10
+httpx==0.24.0
+numpy==1.26.0
+pandas
+protobuf==3.19
+oss2
+backoff
